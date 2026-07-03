@@ -1,0 +1,14 @@
+[project]
+name = "laas"
+version = "0.1.0"
+description = "Larp as a Service"
+dependencies = [
+    "anthropic>=0.116.0",
+    "instructor>=1.15.4",
+    "langfuse>=4.13.0",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+]
+
+[tool.uv]
+dev-dependencies = []
